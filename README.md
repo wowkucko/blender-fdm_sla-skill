@@ -124,3 +124,7 @@ skills/
   resin-print-prep/      gyantás előkészítés
   fdm-print-prep/        szálas előkészítés
 ```
+
+## Licenc
+
+A plugin saját kódja és leírásai [MIT-licencűek](LICENSE). Az emberi alaptestek CC0 licencűek. A telepítő szkripttel letöltött és a külön telepített programokra a saját licencük érvényes, lásd a fenti táblázatokat.
