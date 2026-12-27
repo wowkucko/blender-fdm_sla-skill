@@ -1,0 +1,11 @@
+{
+  "name": "blender-gyantas-nyomtatas",
+  "owner": { "name": "wowkucko" },
+  "plugins": [
+    {
+      "name": "blender-gyantas-nyomtatas",
+      "source": "./",
+      "description": "Blender-modellezés és 3D-nyomtatás (FDM és gyanta) előkészítése Claude-dal"
+    }
+  ]
+}

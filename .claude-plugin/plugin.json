@@ -1,0 +1,5 @@
+{
+  "name": "blender-gyantas-nyomtatas",
+  "version": "0.8.0",
+  "description": "Drive an open Blender through the Freebuff Bridge add-on, build figures from reference pictures (people from anatomical CC0 base meshes), add braids, cloth, chains, joints, surface textures and muscles with ready tools, and prepare models for printing: asks FDM or SLA first, then designs, splits, joins, orients and checks for filament (Bambu Lab P1P) or resin (Elegoo Saturn 4 Ultra), including the sliced resin file."
+}
